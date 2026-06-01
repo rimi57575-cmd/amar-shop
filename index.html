@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমার অনলাইন শপ - আকর্ষণীয় জামার কালেকশন</title>
+    <style>
+        /* ওয়েবসাইটের মূল ডিজাইন বা সাজসজ্জা */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+            text-align: center;
+        }
+        header {
+            background-color: #ff4757;
+            color: white;
+            padding: 30px 10px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+        /* প্রতিটি জামার বক্স বা কার্ড */
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            width: 280px;
+            overflow: hidden;
+            border: 1px solid #eee;
+            transition: transform 0.2s;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .product-image {
+            width: 100%;
+            height: 280px;
+            background-color: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .product-info {
+            padding: 15px;
+        }
+        .product-title {
+            font-size: 18px;
+            margin: 10px 0;
+            color: #2c3e50;
+        }
+        .product-price {
+            color: #ff4757;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        /* অর্ডার বাটন */
+        .order-btn {
+            display: inline-block;
+            background-color: #2ed573;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+        .order-btn:hover {
+            background-color: #26af5f;
+        }
+        /* পেমেন্ট সেকশন */
+        .payment-info {
+            background-color: #fff;
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #d11171; /* বিকাশ কালার */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            text-align: left;
+        }
+        .payment-info h3 {
+            color: #d11171;
+            margin-top: 0;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px;
+            margin-top: 5px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ওয়েবসাইটের নাম -->
+    <header>
+        <h1>আমাদের ফ্যাশন হাউজ</h1>
+        <p>সেরা মানের জামা কাপড়, সাশ্রয়ী মূল্যে সরাসরি আপনার দ্বারে!</p>
+    </header>
+
+    <!-- জামার তালিকা (এখানে ৫টি প্রডাক্ট আছে) -->
+    <div class="container">
+        
+        <!-- জামা ১ -->
+        <div class="product-card">
+            <!-- এখানে পরে আসল ছবির লিংক বসানো যাবে -->
+            <img src="jama1.jpg" alt="থ্রি-পিস" class="product-image">
+            <div class="product-info">
+                <div class="product-title">প্রিমিয়াম সুতি থ্রি-পিস</div>
+                <div class="product-price">৳ ১,৪৫০</div>
+                <!-- নিচে আপনার গুগল ফরমের লিংক বসাবেন -->
+                <a href="https://forms.google.com" target="_blank" class="order-btn">অর্ডার করুন</a>
+            </div>
+        </div>
+
+        <!-- জামা ২ -->
+        <div class="product-card">
+            <img src="jama3.jpg" alt="শাড়ি" class="product-image">
+            <div class="product-info">
+                <div class="product-title">ডিজাইনার জর্জেট কুর্তি</div>
+                <div class="product-price">৳ ৯৫০</div>
+                <a href="https://forms.google.com" target="_blank" class="order-btn">অর্ডার করুন</a>
+            </div>
+        </div>
+
+        <!-- জামা ৩ -->
+        <div class="product-card">
+            <div class="product-image">জামার ছবি ৩</div>
+            <div class="product-info">
+                <div class="product-title">ঐতিহ্যবাহী তাঁতের শাড়ি</div>
+                <div class="product-price">৳ ১,৮০০</div>
+                <a href="https://forms.google.com" target="_blank" class="order-btn">অর্ডার করুন</a>
+            </div>
+        </div>
+
+        <!-- জামা ৪ -->
+        <div class="product-card">
+            <div class="product-image">জামার ছবি ৪</div>
+            <div class="product-info">
+                <div class="product-title">আরামদায়ক লিনেন কামিজ</div>
+                <div class="product-price">৳ ১,১০০</div>
+                <a href="https://forms.google.com" target="_blank" class="order-btn">অর্ডার করুন</a>
+            </div>
+        </div>
+
+        <!-- জামা ৫ -->
+        <div class="product-card">
+            <div class="product-image">জামার ছবি ৫</div>
+            <div class="product-info">
+                <div class="product-title">স্টাইলিশ কটন ওয়ান-পিস</div>
+                <div class="product-price">৳ ৭৫০</div>
+                <a href="https://forms.google.com" target="_blank" class="order-btn">অর্ডার করুন</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- বিকাশ পেমেন্টের নিয়মাবলী -->
+    <div class="payment-info">
+        <h3>বিকাশ পেমেন্ট ও অর্ডার গাইড:</h3>
+        <p>১. আপনার পছন্দের জামাটি নিশ্চিত করে মোট মূল্য আমাদের বিকাশ পার্সোনাল নম্বরে <strong>Send Money</strong> করুন।</p>
+        <p><strong>বিকাশ নম্বর: ০১৭XXXXXXXX (পার্সোনাল)</strong></p>
+        <p>২. টাকা পাঠানো হলে জামার নিচে থাকা <strong>"অর্ডার করুন"</strong> বাটনে ক্লিক করে আপনার নাম, ঠিকানা ও বিকাশ ট্রানজেকশন আইডি (TxID) ফর্মটিতে লিখে সাবমিট করুন।</p>
+    </div>
+
+    <!-- ফুটার বা নিচের অংশ -->
+    <footer>
+        &copy; ২০২৬ আমাদের ফ্যাশন হাউজ | সর্বস্বত্ব সংরক্ষিত।
+    </footer>
+
+</body>
+</html>
